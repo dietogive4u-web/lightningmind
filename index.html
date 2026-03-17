@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>จิตสายฟ้าสู่สันติภาพ</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #fff; color: #000; }
+        body.dark { background-color: #333; color: #fff; }
+        #visitor-counter { margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>จิตสายฟ้าสู่สันติภาพ</h1>
+    <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+    
+    <section id="faq">
+        <h2>คำถามที่พบบ่อย</h2>
+        <p><strong>คำถาม 1:</strong> คำตอบ 1</p>
+        <p><strong>คำถาม 2:</strong> คำตอบ 2</p>
+    </section>
+    
+    <section id="success-stories">
+        <h2>เรื่องราวความสำเร็จ</h2>
+        <p>นี่คือเรื่องราวความสำเร็จ ที่สามารถสร้างแรงบันดาลใจให้กับคุณ</p>
+    </section>
+    
+    <section id="contact">
+        <h2>ติดต่อเรา</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="ชื่อ" required>
+            <input type="email" placeholder="อีเมล" required>
+            <textarea placeholder="ข้อความ" required></textarea>
+            <button type="submit">ส่งข้อความ</button>
+        </form>
+    </section>
+    
+    <section id="qr-code">
+        <h2>QR Code ของเรา</h2>
+        <img src="qr_code.png" alt="QR Code">
+    </section>
+    
+    <section id="share-buttons">
+        <h2>แชร์</h2>
+        <button>แชร์บน Facebook</button>
+        <button>แชร์บน Twitter</button>
+    </section>
+    
+    <div id="visitor-counter">Visitor Count: <span id="count">0</span></div>
+    
+    <script>
+        let count = 0;
+        window.onload = function() {
+            count++;
+            document.getElementById('count').innerText = count;
+        };
+        
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark');
+        }
+    </script>
+</body>
+</html>
